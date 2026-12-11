@@ -108,7 +108,7 @@ export const MobileHeroSlider = ({
         </p>
         
         <div className="mobile-location-badge">
-          <MapPin size={13} /> আলমদীপাড়া, বাগাতিপাড়া
+          <MapPin size={13} /> আলমদীপাড়া,নানশ্রী 
         </div>
       </div>
 

@@ -1,21 +1,36 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn-BD">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#16a34a" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <title>আলমদীপাড়া ডিজিটাল গ্রাম — "আমাদের গ্রাম, আমাদের তথ্য, আমাদের সেবা"</title>
-    <meta name="description" content="আলমদীপাড়া ডিজিটাল গ্রাম - কৃষি, শিক্ষা, খেলাধুলা, মসজিদ, সামাজিক ও সাংস্কৃতিক খবরের ওয়ান স্টপ ডিজিটাল প্ল্যাটফর্ম।" />
-    
+    <meta name="theme-color" content="#16a34a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- SEO metadata: per-route values are written at build time by
+         scripts/prerender-meta.mjs and kept in sync at runtime by
+         src/seo/SeoManager.jsx. Source of truth: src/seo/seoRoutes.js -->
+    <title>আলমদীপাড়া ডিজিটাল গ্রাম | আলমদীপাড়া গ্রাম, বাংলাদেশ</title>
+    <meta name="description" content="আলমদীপাড়া ডিজিটাল গ্রাম (Alamdipara Digital Village) — আলমদীপাড়া গ্রামের কৃষি, শিক্ষা, মসজিদ, খেলাধুলা, আবহাওয়া, মানচিত্র ও সামাজিক সেবার তথ্য এক জায়গায়।" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://amader-alomthepara.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="আলমদীপাড়া ডিজিটাল গ্রাম" />
+    <meta property="og:locale" content="bn_BD" />
+    <meta property="og:title" content="আলমদীপাড়া ডিজিটাল গ্রাম | আলমদীপাড়া গ্রাম, বাংলাদেশ" />
+    <meta property="og:description" content="আলমদীপাড়া ডিজিটাল গ্রাম (Alamdipara Digital Village) — আলমদীপাড়া গ্রামের কৃষি, শিক্ষা, মসজিদ, খেলাধুলা, আবহাওয়া, মানচিত্র ও সামাজিক সেবার তথ্য এক জায়গায়।" />
+    <meta property="og:url" content="https://amader-alomthepara.vercel.app/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="আলমদীপাড়া ডিজিটাল গ্রাম | আলমদীপাড়া গ্রাম, বাংলাদেশ" />
+    <meta name="twitter:description" content="আলমদীপাড়া ডিজিটাল গ্রাম (Alamdipara Digital Village) — আলমদীপাড়া গ্রামের কৃষি, শিক্ষা, মসজিদ, খেলাধুলা, আবহাওয়া, মানচিত্র ও সামাজিক সেবার তথ্য এক জায়গায়।" />
+    <script type="application/ld+json" data-seo="page">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://amader-alomthepara.vercel.app/#website","url":"https://amader-alomthepara.vercel.app/","name":"আলমদীপাড়া ডিজিটাল গ্রাম","alternateName":"Alamdipara Digital Village","inLanguage":"bn-BD"},{"@type":"WebPage","@id":"https://amader-alomthepara.vercel.app/#webpage","url":"https://amader-alomthepara.vercel.app/","name":"আলমদীপাড়া ডিজিটাল গ্রাম | আলমদীপাড়া গ্রাম, বাংলাদেশ","description":"আলমদীপাড়া ডিজিটাল গ্রাম (Alamdipara Digital Village) — আলমদীপাড়া গ্রামের কৃষি, শিক্ষা, মসজিদ, খেলাধুলা, আবহাওয়া, মানচিত্র ও সামাজিক সেবার তথ্য এক জায়গায়।","inLanguage":"bn-BD","isPartOf":{"@id":"https://amader-alomthepara.vercel.app/#website"}}]}</script>
+
     <!-- Google Fonts: Hind Siliguri & Noto Serif Bengali -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Leaflet CSS for Map -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
   </head>

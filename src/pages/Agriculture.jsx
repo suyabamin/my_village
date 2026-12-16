@@ -190,7 +190,7 @@ export const Agriculture = () => {
               <div style={{ marginTop: '1.25rem', paddingTop: '0.85rem', borderTop: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
                 <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>আপডেট: {field.updatedAt}</span>
                 <Link to={`/agriculture/${field.id}`} className="btn btn-primary btn-sm btn-mobile-full">
-                  বিস্তারিত দেখুন →
+                  {field.name} মাঠের বিস্তারিত দেখুন →
                 </Link>
               </div>
             </div>

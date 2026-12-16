@@ -1,0 +1,17 @@
+# Alamdipara Digital Village — https://amader-alomthepara.vercel.app
+# Public village pages are crawlable. Auth and authenticated areas are not.
+# Note: robots.txt is a crawling directive, not access control; those routes
+# remain protected by Firebase Authentication and role guards in the app.
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /verify-email
+Disallow: /tournament/*/manage
+
+Sitemap: https://amader-alomthepara.vercel.app/sitemap.xml

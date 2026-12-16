@@ -5,6 +5,7 @@ import { AuthProvider } from './context/AuthContext';
 import { NotificationProvider } from './context/NotificationContext';
 import { EditModeProvider } from './context/EditModeContext';
 import { AppRoutes } from './routes/AppRoutes';
+import { SeoManager } from './seo/SeoManager';
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <NotificationProvider>
           <EditModeProvider>
             <BrowserRouter>
+              <SeoManager />
               <AppRoutes />
             </BrowserRouter>
           </EditModeProvider>

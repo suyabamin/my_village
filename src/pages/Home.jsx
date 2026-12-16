@@ -406,7 +406,7 @@ export const Home = () => {
           onMouseLeave={() => setIsSliderPaused(false)}
         >
           <div className="hero-text">
-            <h2>
+            <h1>
               <EditableText
                 value={siteSettings?.heroTitle || 'আলমদীপাড়া ডিজিটাল গ্রামে'}
                 collection="site_settings"
@@ -416,7 +416,7 @@ export const Home = () => {
               />
               <br />
               আপনাকে স্বাগতম!
-            </h2>
+            </h1>
             <p>
               <Quote size={16} /> "
               <EditableText

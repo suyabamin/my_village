@@ -30,6 +30,7 @@ const VerifyEmail = lazy(() => import('../pages/VerifyEmail').then(m => ({ defau
 const Profile = lazy(() => import('../pages/Profile').then(m => ({ default: m.Profile })));
 const Dashboard = lazy(() => import('../pages/Dashboard').then(m => ({ default: m.Dashboard })));
 const Admin = lazy(() => import('../pages/Admin').then(m => ({ default: m.Admin })));
+const NotFound = lazy(() => import('../pages/NotFound').then(m => ({ default: m.NotFound })));
 
 const PageLoader = () => (
   <div style={{ padding: '4rem 1.25rem', textAlign: 'center' }} className="container">
@@ -90,14 +91,15 @@ export const AppRoutes = () => {
               </ProtectedRoute>
             } 
           />
-          <Route 
-            path="admin" 
+          <Route
+            path="admin"
             element={
               <RoleGuard requiredRole="super_admin">
                 <Admin />
               </RoleGuard>
-            } 
+            }
           />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </Suspense>

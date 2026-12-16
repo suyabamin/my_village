@@ -69,7 +69,7 @@
   flex-shrink: 0;
 }
 
-.mobile-logo-text h1 {
+.mobile-logo-text .mobile-brand-name {
   font-size: 18px;
   font-weight: 700;
   line-height: 1.15;

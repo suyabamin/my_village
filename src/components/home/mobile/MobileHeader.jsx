@@ -21,7 +21,7 @@ export const MobileHeader = ({ onOpenMobileNav, onOpenSearch }) => {
             </svg>
           </div>
           <div className="mobile-logo-text">
-            <h1>আলমদীপাড়া</h1>
+            <p className="mobile-brand-name">আলমদীপাড়া</p>
             <p>ডিজিটাল গ্রাম</p>
           </div>
         </div>

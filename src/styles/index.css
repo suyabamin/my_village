@@ -3054,7 +3054,7 @@ p, li, span, div {
   box-shadow: 0 2px 6px rgba(0,0,0,0.25);
 }
 
-.sidebar-logo h1 {
+.sidebar-logo .sidebar-brand-name {
   font-size: 17px;
   line-height: 1.2;
   font-weight: 700;
@@ -3474,7 +3474,7 @@ p, li, span, div {
   z-index: 2;
 }
 
-.hero-text h2 {
+.hero-text h1, .hero-text h2 {
   font-size: 26px;
   margin-bottom: 6px;
   color: #ffffff;
@@ -4139,7 +4139,7 @@ p, li, span, div {
   .search-bar {
     display: none;
   }
-  .hero-text h2 {
+  .hero-text h1, .hero-text h2 {
     font-size: 20px;
   }
   .services-grid {

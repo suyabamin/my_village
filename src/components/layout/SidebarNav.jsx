@@ -54,7 +54,7 @@ export const SidebarNav = () => {
             </svg>
           </div>
           <div>
-            <h1>আলমদীপাড়া ডিজিটাল গ্রাম</h1>
+            <p className="sidebar-brand-name">আলমদীপাড়া ডিজিটাল গ্রাম</p>
             <span>একাদারে তথ্য, উন্নয়ন, সমৃদ্ধি</span>
           </div>
         </div>
